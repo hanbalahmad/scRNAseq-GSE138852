@@ -1,0 +1,6 @@
+*.rds
+*.csv.gz
+*.mtx.gz
+.Rproj.user
+.Rhistory
+.RData
